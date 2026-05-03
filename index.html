@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Soul Archive | BLEACH Anime Index</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-dark"></div>
+<div class="overlay-grunge"></div>
+
+<!-- Header with Zanpakuto vibe -->
+<header class="soul-header">
+    <div class="header-container">
+        <div class="logo-area">
+            <div class="zanpakuto-icon" id="zanpakutoIcon">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#f5c542" stroke-width="1.2">
+                    <path d="M12 2 L12 7 M12 7 L8 11 L12 15 L16 11 L12 7Z" fill="#2a1f14" stroke="#f5c542"/>
+                    <rect x="10" y="15" width="4" height="7" fill="#2a1f14" stroke="#f5c542"/>
+                    <circle cx="12" cy="18" r="1" fill="#f5c542"/>
+                </svg>
+            </div>
+            <h1>⚔️ SOUL ARCHIVE <span class="badge-bleach">千年血戦篇</span></h1>
+        </div>
+        <p class="subtitle">Ultimate BLEACH Anime Index • 死神代行</p>
+        <div class="stats-bleach">
+            <span id="totalAnimeCount">Loading...</span> records in Soul Slayer Database
+        </div>
+    </div>
+</header>
+
+<!-- Search & Filter Bar (Senkaimon style) -->
+<div class="search-realm">
+    <div class="search-wrapper">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f5c542" stroke-width="1.5">
+            <circle cx="10" cy="10" r="7"/>
+            <line x1="15" y1="15" x2="21" y2="21"/>
+        </svg>
+        <input type="text" id="searchInput" placeholder="Search by Shinigami name or arc..." class="soul-search">
+    </div>
+    <select id="genreFilter" class="soul-filter">
+        <option value="all">All Divisions / Genres</option>
+        <option value="Action">Action</option>
+        <option value="Supernatural">Supernatural</option>
+        <option value="Shounen">Shounen</option>
+        <option value="Fantasy">Fantasy</option>
+        <option value="Martial Arts">Martial Arts</option>
+    </select>
+</div>
+
+<!-- Anime Cards Grid (12 per page) -->
+<div class="hollow-grid" id="cardsContainer">
+    <div class="loading-soul">⚡ Unleashing Soul Reapers...</div>
+</div>
+
+<!-- Pagination Controls -->
+<div class="pagination-bleach">
+    <button id="prevBtn" class="paginate-btn" disabled>〈 SENKAIMON</button>
+    <span class="paginate-info" id="pageInfo">Page 1 of 1</span>
+    <button id="nextBtn" class="paginate-btn" disabled>ZANPAKUTO 〉</button>
+</div>
+
+<!-- Footer with Seireitei vibe -->
+<footer class="soul-footer">
+    <p>© Soul Archive — Fan-made index | No copyright infringement intended</p>
+    <button id="footerLegalBtn" class="legal-bleach">📜 Gotei 13 Legal & DMCA</button>
+</footer>
+
+<!-- Legal Modal -->
+<div id="legalModal" class="legal-modal">
+    <div class="legal-modal-content">
+        <div class="legal-inner">
+            <button class="close-modal" id="closeModalBtn">✕ Close Gate</button>
+            <h2>⚔️ Soul Archive | Legal Information</h2>
+            <p><strong>Disclaimer:</strong> This is a fan-made index. We do not host any media. All content is for informational purposes under fair use. 18+ only.</p>
+            <h3>DMCA Compliance</h3>
+            <p>Respecting original creators (Kubo Tite, Shueisha, Pierrot). For takedown requests: send specific URLs to legal@soularchive.com. Processed within 48h.</p>
+            <p><strong>Contact:</strong> legal@soularchive.com</p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
