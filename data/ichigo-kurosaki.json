@@ -1,0 +1,34 @@
+{
+  "title": {
+    "english": "BLEACH: Thousand-Year Blood War",
+    "romaji": "Bleach: Sennen Kessen-hen",
+    "kanji": "BLEACH 千年血戦篇"
+  },
+  "bannerImage": "https://placehold.co/400x170/1f1914/f5c542?text=Ichigo+Zangetsu",
+  "type": "TV (2022)",
+  "episodes": 52,
+  "duration": "24 min",
+  "status": "Returning Series",
+  "studio": "Pierrot",
+  "source": "Manga",
+  "genres": ["Action", "Supernatural", "Shounen", "Martial Arts"],
+  "score": "9.11/10",
+  "synopsis": "Ichigo Kurosaki awakens his true Bankai as Yhwach, king of the Quincies, declares war on Soul Society. The final arc — the battle of Shinigami vs. Wandenreich begins.",
+  "links": {
+    "customLinks": [
+      { "name": "Official Site", "url": "https://bleach-anime.com", "icon": "⚔️" },
+      { "name": "MyAnimeList", "url": "https://myanimelist.net/anime/41467/Bleach__Sennen_Kessen-hen", "icon": "📘" },
+      { "name": "AniList", "url": "https://anilist.co/anime/119899/Bleach-Sennen-Kessenhen", "icon": "🎴" }
+    ],
+    "telegramChannels": [
+      { "name": "Bleach Updates", "url": "https://t.me/bleach_tybw", "icon": "📢" },
+      { "name": "Subbed Episodes", "url": "https://t.me/bleach_subs", "icon": "🎬" },
+      { "name": "Dubbed", "url": "https://t.me/bleach_dubbed", "icon": "🎙️" },
+      { "name": "Soul Society News", "url": "https://t.me/ss_news", "icon": "📰" }
+    ],
+    "telegramGroups": [
+      { "name": "Division 13 Chat", "url": "https://t.me/bleach_div13", "icon": "💬" },
+      { "name": "Zanpakuto Lounge", "url": "https://t.me/zanpakuto_fans", "icon": "👥" }
+    ]
+  }
+}
